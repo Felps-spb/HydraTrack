@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">HydraTrack</string>
+    <string name="widget_description">Acompanhe seu progresso de hidratação</string>
 </resources>

@@ -61,7 +61,7 @@ private val DarkColorScheme = darkColorScheme(
 
 @Composable
 fun HydraTrackTheme(
-    darkTheme: Boolean = true,
+    darkTheme: Boolean = isSystemInDarkTheme(),
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
